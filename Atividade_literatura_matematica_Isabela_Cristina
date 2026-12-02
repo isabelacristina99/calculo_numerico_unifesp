@@ -1,0 +1,58 @@
+# Cálculo Numérico na Literatura: a extrapolação do Rio Mississippi, por Mark Twain
+
+> Atividade interdisciplinar de **Cálculo Numérico**: encontrar uma obra (livro, poema, música etc.) que use conceitos da disciplina.
+
+---
+
+## 1. A obra
+
+| Campo | Informação |
+|---|---|
+| **Título original** | *Life on the Mississippi* |
+| **Título em português** | *Vida no Mississippi* |
+| **Autor** | Mark Twain (pseudônimo de Samuel Langhorne Clemens, 1835–1910) |
+| **Ano de publicação** | 1883 |
+| **Editora original** | James R. Osgood & Company, Boston |
+| **Gênero** | Memórias / relato de viagem |
+| **Capítulo do trecho** | Capítulo XVII, *"Cut-offs and Stephen"* |
+| **Situação autoral** | Domínio público |
+| **Texto integral** | [Project Gutenberg](https://www.gutenberg.org/ebooks/245) |
+
+Mark Twain, autor de *As Aventuras de Tom Sawyer* e *As Aventuras de Huckleberry Finn*, trabalhou como piloto de barco a vapor no Rio Mississippi antes de virar escritor. Em *Life on the Mississippi* ele conta essa experiência e explica como o rio funciona. Uma das coisas que ele descreve são os **cut-offs** (cortes de meandro): o rio rompe a faixa de terra estreita de uma curva e abre um caminho mais curto, e assim o percurso total fica menor.
+
+No capítulo XVII, Twain usa dados reais sobre esse encurtamento para fazer uma **extrapolação linear** absurda de propósito. É uma sátira ao uso descuidado de modelos matemáticos.
+
+---
+
+## 2. O trecho
+
+### Original (inglês)
+
+> "In the space of one hundred and seventy-six years the Lower Mississippi has shortened itself two hundred and forty-two miles. That is an average of a trifle over one mile and a third per year. Therefore, any calm person, who is not blind or idiotic, can see that in the Old Oölitic Silurian Period, just a million years ago next November, the Lower Mississippi River was upwards of one million three hundred thousand miles long, and stuck out over the Gulf of Mexico like a fishing-rod. And by the same token any person can see that seven hundred and forty-two years from now the Lower Mississippi will be only a mile and three-quarters long, and Cairo and New Orleans will have joined their streets together, and be plodding comfortably along under a single mayor and a mutual board of aldermen. There is something fascinating about science. One gets such wholesale returns of conjecture out of such a trifling investment of fact."
+>
+> Mark Twain, *Life on the Mississippi* (1883), cap. XVII
+
+### Tradução livre (português)
+
+> "Em cento e setenta e seis anos, o Baixo Mississippi encurtou duzentas e quarenta e duas milhas. Isso dá uma média de pouco mais de uma milha e um terço por ano. Portanto, qualquer pessoa sensata, que não seja cega nem idiota, pode ver que no Velho Período Oolítico Siluriano, há exatamente um milhão de anos em novembro próximo, o Baixo Mississippi tinha mais de um milhão e trezentas mil milhas de comprimento e se projetava sobre o Golfo do México como uma vara de pescar. Pela mesma lógica, qualquer um pode ver que daqui a setecentos e quarenta e dois anos o Baixo Mississippi terá só uma milha e três quartos, e Cairo e Nova Orleans terão juntado suas ruas e seguirão tranquilas sob um único prefeito e uma mesma câmara de vereadores. Há algo fascinante na ciência. Obtém-se um retorno enorme em conjecturas a partir de um investimento tão pequeno em fatos."
+
+*(Obs.: o "Período Oolítico Siluriano" não existe. Twain mistura termos geológicos de propósito, como parte da piada.)*
+
+---
+
+### 3 Interpolação × extrapolação
+
+Esse é o centro do trecho:
+
+- **Interpolação**: estimar valores **dentro** do intervalo dos dados observados (aqui, dentro dos 176 anos). Em geral o erro fica controlado.
+- **Extrapolação**: estimar valores **fora** desse intervalo. O erro pode crescer sem limite, porque nada garante que o modelo continue valendo longe dos dados.
+
+## 4. Por que essa obra é interessante para a disciplina
+
+1. **Mostra um erro clássico**: tratar como válido para sempre um modelo ajustado a uma janela pequena de dados.
+2. **A matemática está certa e a conclusão está errada.** Isso deixa claro que um cálculo correto não salva um modelo ruim.
+3. **A última frase resume a lição**: *"Obtém-se um retorno enorme em conjecturas a partir de um investimento tão pequeno em fatos."* Ou seja, com poucos dados não dá para tirar conclusões tão longe deles.
+4. **Continua atual**: a mesma armadilha aparece em projeções de crescimento populacional, epidemias, mercado financeiro e no uso de modelos de regressão fora do domínio de treino.
+
+---
+
