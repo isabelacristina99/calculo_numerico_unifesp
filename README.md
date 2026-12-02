@@ -2,7 +2,7 @@
 
 Bem-vindo(a) ao repositório de **Cálculo Numérico**! 🧮
 
-Este espaço reúne atividades, implementações computacionais e experimentos desenvolvidos ao longo da disciplina de Cálculo Numérico da **Universidade Federal de São Paulo (UNIFESP)**.
+Este espaço reúne aulas, atividades, implementações computacionais e experimentos desenvolvidos ao longo da disciplina de Cálculo Numérico da **Universidade Federal de São Paulo (UNIFESP)**.
 
 A ideia é explorar como problemas matemáticos podem ser resolvidos computacionalmente, transformando teoria em algoritmos — e, eventualmente, em algumas linhas de Python.
 
